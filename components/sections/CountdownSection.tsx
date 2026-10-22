@@ -7,8 +7,8 @@ type CountdownParts = { days: number; hours: number; minutes: number; seconds: n
 
 const WEDDING_START = new Date("2027-02-18T10:00:00+05:30").getTime();
 
-function taNumber(value: number) {
-  return String(value).padStart(2, "0").replace(/[0-9]/g, (d) => "௦௧௨௩௪௫௬௭௮௯"[Number(d)]);
+function padTwo(value: number) {
+  return String(value).padStart(2, "0");
 }
 
 export default function CountdownSection() {
@@ -50,13 +50,13 @@ export default function CountdownSection() {
               [countdown.seconds, "விநாடிகள்"],
             ] as const).map(([value, label]) => (
               <div className="countdown-unit" key={label}>
-                <strong>{taNumber(Number(value))}</strong>
+                <strong>{padTwo(Number(value))}</strong>
                 <span>{label}</span>
               </div>
             ))}
           </div>
         )}
-        <p className="countdown-date">௧௮ பிப்ரவரி ௨௦௨௭ · காலை ௧௦:௦௦ மணி</p>
+        <p className="countdown-date">18 February 2027 · 10:00 AM</p>
       </div>
     </section>
   );
