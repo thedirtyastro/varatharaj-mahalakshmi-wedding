@@ -1,0 +1,410 @@
+[
+  {
+    "file": "background/mountain_range.png",
+    "width": 359,
+    "height": 103,
+    "format": "PNG with alpha",
+    "source_crop": [
+      0,
+      8,
+      370,
+      133
+    ]
+  },
+  {
+    "file": "background/cloud_bank.png",
+    "width": 243,
+    "height": 115,
+    "format": "PNG with alpha",
+    "source_crop": [
+      380,
+      0,
+      630,
+      132
+    ]
+  },
+  {
+    "file": "background/distant_trees_left.png",
+    "width": 258,
+    "height": 191,
+    "format": "PNG with alpha",
+    "source_crop": [
+      0,
+      155,
+      268,
+      350
+    ]
+  },
+  {
+    "file": "background/distant_trees_mid.png",
+    "width": 315,
+    "height": 147,
+    "format": "PNG with alpha",
+    "source_crop": [
+      268,
+      155,
+      590,
+      350
+    ]
+  },
+  {
+    "file": "effects/birds.png",
+    "width": 248,
+    "height": 71,
+    "format": "PNG with alpha",
+    "source_crop": [
+      630,
+      0,
+      895,
+      118
+    ]
+  },
+  {
+    "file": "effects/floating_petals.png",
+    "width": 350,
+    "height": 107,
+    "format": "PNG with alpha",
+    "source_crop": [
+      900,
+      0,
+      1280,
+      118
+    ]
+  },
+  {
+    "file": "decor/hanging_garlands_top.png",
+    "width": 241,
+    "height": 129,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1284,
+      0,
+      1536,
+      135
+    ]
+  },
+  {
+    "file": "temple/gopuram_main.png",
+    "width": 175,
+    "height": 226,
+    "format": "PNG with alpha",
+    "source_crop": [
+      590,
+      90,
+      765,
+      352
+    ]
+  },
+  {
+    "file": "temple/pillar_left.png",
+    "width": 71,
+    "height": 167,
+    "format": "PNG with alpha",
+    "source_crop": [
+      765,
+      155,
+      840,
+      352
+    ]
+  },
+  {
+    "file": "temple/pillar_right.png",
+    "width": 81,
+    "height": 182,
+    "format": "PNG with alpha",
+    "source_crop": [
+      840,
+      155,
+      930,
+      352
+    ]
+  },
+  {
+    "file": "temple/mandapam_entrance.png",
+    "width": 283,
+    "height": 155,
+    "format": "PNG with alpha",
+    "source_crop": [
+      930,
+      170,
+      1220,
+      352
+    ]
+  },
+  {
+    "file": "background/trees_right.png",
+    "width": 305,
+    "height": 175,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1218,
+      158,
+      1536,
+      350
+    ]
+  },
+  {
+    "file": "foliage/banana_leaves_left.png",
+    "width": 360,
+    "height": 153,
+    "format": "PNG with alpha",
+    "source_crop": [
+      0,
+      382,
+      370,
+      552
+    ]
+  },
+  {
+    "file": "foliage/banana_leaves_right.png",
+    "width": 328,
+    "height": 157,
+    "format": "PNG with alpha",
+    "source_crop": [
+      585,
+      380,
+      930,
+      552
+    ]
+  },
+  {
+    "file": "foliage/palm_trees.png",
+    "width": 325,
+    "height": 156,
+    "format": "PNG with alpha",
+    "source_crop": [
+      260,
+      382,
+      585,
+      552
+    ]
+  },
+  {
+    "file": "flowers/flower_tree_left.png",
+    "width": 182,
+    "height": 154,
+    "format": "PNG with alpha",
+    "source_crop": [
+      915,
+      382,
+      1105,
+      552
+    ]
+  },
+  {
+    "file": "flowers/flower_tree_right.png",
+    "width": 168,
+    "height": 140,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1100,
+      382,
+      1268,
+      552
+    ]
+  },
+  {
+    "file": "foliage/large_plant_right.png",
+    "width": 285,
+    "height": 170,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1240,
+      382,
+      1536,
+      552
+    ]
+  },
+  {
+    "file": "flowers/foreground_flower_beds.png",
+    "width": 510,
+    "height": 84,
+    "format": "PNG with alpha",
+    "source_crop": [
+      0,
+      590,
+      520,
+      684
+    ]
+  },
+  {
+    "file": "background/garden_path.png",
+    "width": 312,
+    "height": 80,
+    "format": "PNG with alpha",
+    "source_crop": [
+      520,
+      575,
+      840,
+      688
+    ]
+  },
+  {
+    "file": "effects/sun_glow_particles.png",
+    "width": 100,
+    "height": 97,
+    "format": "PNG with alpha",
+    "source_crop": [
+      830,
+      580,
+      930,
+      700
+    ]
+  },
+  {
+    "file": "effects/butterflies.png",
+    "width": 110,
+    "height": 97,
+    "format": "PNG with alpha",
+    "source_crop": [
+      930,
+      580,
+      1040,
+      700
+    ]
+  },
+  {
+    "file": "decor/hanging_bells.png",
+    "width": 211,
+    "height": 98,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1040,
+      580,
+      1264,
+      700
+    ]
+  },
+  {
+    "file": "decor/marigold_garland.png",
+    "width": 135,
+    "height": 98,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1265,
+      580,
+      1400,
+      700
+    ]
+  },
+  {
+    "file": "decor/decorative_flower_pillar.png",
+    "width": 74,
+    "height": 123,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1420,
+      580,
+      1536,
+      720
+    ]
+  },
+  {
+    "file": "couple/groom_standing.png",
+    "width": 104,
+    "height": 272,
+    "format": "PNG with alpha",
+    "source_crop": [
+      15,
+      710,
+      165,
+      982
+    ]
+  },
+  {
+    "file": "couple/bride_standing.png",
+    "width": 127,
+    "height": 251,
+    "format": "PNG with alpha",
+    "source_crop": [
+      150,
+      720,
+      315,
+      982
+    ]
+  },
+  {
+    "file": "couple/couple_seated_ceremony.png",
+    "width": 285,
+    "height": 196,
+    "format": "PNG with alpha",
+    "source_crop": [
+      310,
+      748,
+      625,
+      980
+    ]
+  },
+  {
+    "file": "decor/homam_fire_altar.png",
+    "width": 175,
+    "height": 162,
+    "format": "PNG with alpha",
+    "source_crop": [
+      625,
+      755,
+      800,
+      980
+    ]
+  },
+  {
+    "file": "decor/brass_lamps.png",
+    "width": 145,
+    "height": 204,
+    "format": "PNG with alpha",
+    "source_crop": [
+      795,
+      765,
+      960,
+      980
+    ]
+  },
+  {
+    "file": "decor/pooja_vessels_flowers.png",
+    "width": 202,
+    "height": 111,
+    "format": "PNG with alpha",
+    "source_crop": [
+      960,
+      780,
+      1162,
+      980
+    ]
+  },
+  {
+    "file": "decor/mandapam_arch.png",
+    "width": 211,
+    "height": 211,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1150,
+      750,
+      1370,
+      980
+    ]
+  },
+  {
+    "file": "couple/hands_closeup.png",
+    "width": 135,
+    "height": 194,
+    "format": "PNG with alpha",
+    "source_crop": [
+      1390,
+      750,
+      1536,
+      980
+    ]
+  },
+  {
+    "file": "background/base_sky.svg",
+    "width": 1080,
+    "height": 1920,
+    "format": "SVG base background gradient"
+  },
+  {
+    "file": "background/base_ground.svg",
+    "width": 1080,
+    "height": 700,
+    "format": "SVG gradient ground"
+  }
+]

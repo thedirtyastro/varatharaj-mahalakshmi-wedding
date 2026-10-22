@@ -1,0 +1,34 @@
+{
+  "canvas": { "aspectRatio": "9:16", "referenceViewport": "1080x1920", "overflow": "hidden" },
+  "layers": [
+    { "file": "background/base_sky.svg", "zIndex": 0, "depth": "far", "motionMultiplier": 0.04, "purpose": "Base sky gradient" },
+    { "file": "background/cloud_bank.png", "zIndex": 1, "depth": "far", "motionMultiplier": 0.06, "purpose": "Soft sky clouds" },
+    { "file": "background/mountain_range.png", "zIndex": 2, "depth": "far", "motionMultiplier": 0.1, "purpose": "Distant mountains" },
+    { "file": "background/distant_trees_left.png", "zIndex": 3, "depth": "far-mid", "motionMultiplier": 0.16, "purpose": "Distant treeline" },
+    { "file": "background/distant_trees_mid.png", "zIndex": 4, "depth": "mid", "motionMultiplier": 0.2, "purpose": "Secondary trees" },
+    { "file": "background/trees_right.png", "zIndex": 5, "depth": "mid", "motionMultiplier": 0.23, "purpose": "Right-side foliage" },
+    { "file": "temple/gopuram_main.png", "zIndex": 8, "depth": "hero-mid", "motionMultiplier": 0.3, "purpose": "Main temple tower" },
+    { "file": "temple/mandapam_entrance.png", "zIndex": 9, "depth": "hero-mid", "motionMultiplier": 0.31, "purpose": "Temple entrance" },
+    { "file": "background/garden_path.png", "zIndex": 10, "depth": "near-mid", "motionMultiplier": 0.38, "purpose": "Perspective path" },
+    { "file": "flowers/flower_tree_left.png", "zIndex": 11, "depth": "near", "motionMultiplier": 0.46, "purpose": "Left flowering tree" },
+    { "file": "flowers/flower_tree_right.png", "zIndex": 12, "depth": "near", "motionMultiplier": 0.46, "purpose": "Right flowering tree" },
+    { "file": "foliage/banana_leaves_left.png", "zIndex": 20, "depth": "foreground", "motionMultiplier": 0.7, "purpose": "Left foreground leaves; small organic sway" },
+    { "file": "foliage/banana_leaves_right.png", "zIndex": 21, "depth": "foreground", "motionMultiplier": 0.72, "purpose": "Right foreground leaves; independent sway" },
+    { "file": "flowers/foreground_flower_beds.png", "zIndex": 22, "depth": "foreground", "motionMultiplier": 0.64, "purpose": "Flower border" },
+    { "file": "decor/hanging_garlands_top.png", "zIndex": 25, "depth": "overlay", "motionMultiplier": 0.36, "purpose": "Top garland decoration" },
+    { "file": "decor/hanging_bells.png", "zIndex": 26, "depth": "overlay", "motionMultiplier": 0.34, "purpose": "Hanging bells" },
+    { "file": "effects/birds.png", "zIndex": 14, "depth": "sky-overlay", "motionMultiplier": 0.18, "purpose": "Bird glide" },
+    { "file": "effects/floating_petals.png", "zIndex": 30, "depth": "particles", "motionMultiplier": 0.55, "purpose": "Floating petals" },
+    { "file": "effects/sun_glow_particles.png", "zIndex": 31, "depth": "particles", "motionMultiplier": 0.28, "purpose": "Subtle light particles" },
+    { "file": "couple/groom_standing.png", "zIndex": 40, "depth": "focal", "motionMultiplier": 0.24, "purpose": "Reception groom; show in reception scene only" },
+    { "file": "couple/bride_standing.png", "zIndex": 41, "depth": "focal", "motionMultiplier": 0.24, "purpose": "Reception bride; show in reception scene only" },
+    { "file": "couple/couple_seated_ceremony.png", "zIndex": 42, "depth": "focal", "motionMultiplier": 0.22, "purpose": "Wedding couple; show in wedding scene only" },
+    { "file": "couple/hands_closeup.png", "zIndex": 43, "depth": "focal", "motionMultiplier": 0.2, "purpose": "Close-up hands; show in closing scene only" }
+  ],
+  "notes": [
+    "These are suggested relative motion multipliers, not rigid pixel values.",
+    "Use scene-specific groups: do not render standing and seated couple assets simultaneously.",
+    "Keep text as real HTML/SVG for Tamil correctness and accessibility.",
+    "Use slow scroll-linked transforms and keep all animations reversible when scrolling upward."
+  ]
+}
