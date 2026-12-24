@@ -10,6 +10,8 @@ A complete Next.js App Router wedding invitation with GSAP scroll-linked paralla
 ## Run locally
 
 ```bash
+git clone https://github.com/thedirtyastro/varatharaj-mahalakshmi-wedding.git
+cd varatharaj-mahalakshmi-wedding
 npm install
 npm run dev
 ```
@@ -22,6 +24,8 @@ Open `http://localhost:3000`.
 npm run build
 npm run start
 ```
+
+Update Next.js before you deploy. The version in `package.json` has a known security issue, and `npm run build` can stop to recommend the update.
 
 ## Where to edit wedding details
 
